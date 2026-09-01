@@ -2,7 +2,7 @@
   "name": "elaraby-germany",
   "packageManager": "pnpm@9.15.9",
   "engines": {
-    "node": "20.x"
+    "node": "22.x"
   },
   "type": "module",
   "private": true,
