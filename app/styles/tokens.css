@@ -1,0 +1,46 @@
+/**
+ * Design Tokens
+ *
+ * Core token definitions for colors, typography, spacing, and border radii.
+ * Tailwind configuration imports these tokens to guarantee strict alignment.
+ */
+
+:root {
+  /* ─── Base Color Palette ─── */
+  --color-background: #ffffff;       /* White background */
+  --color-surface: #f8fafc;          /* Light slate card/section background */
+  --color-purple-dark: #f1f5f9;      /* Light border/container accent */
+  --color-surface-hover: #f1f5f9;    /* Hover background */
+  --color-border: #e2e8f0;           /* Subtle slate border */
+  --color-border-accent: #cbd5e1;    /* Secondary border accent */
+
+  /* ─── Brand Colors ─── */
+  --color-primary: #0055B8;          /* Brand blue color */
+  --color-primary-hover: #004494;    /* Darker brand blue for hover states */
+  --color-primary-40: #0055B8;       /* Muted primary accent */
+  --color-primary-15: rgba(0, 85, 184, 0.1); /* Semi-transparent primary */
+  --color-primary-10: rgba(0, 85, 184, 0.05);  /* Header background opacity */
+
+  --color-secondary: #007bff;        /* Vibrant blue secondary accent */
+
+  /* ─── Text Colors ─── */
+  --color-text: #081628;             /* Default body text (dark navy) */
+  --color-text-default: #081628;     /* Default body text (dark navy) */
+  --color-text-muted: #4a5568;       /* Muted text (slate gray) */
+
+  /* ─── Typography Tokens ─── */
+  --font-sans: 'Helvetica Neue LT Arabic', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* ─── Spacing Tokens ─── */
+  --spacing-section: 6rem;           /* 96px standard section vertical padding */
+  --spacing-card-gap: 1.5rem;        /* 24px standard grid gap */
+
+  /* ─── Border Radius Tokens ─── */
+  --radius-card: 1rem;               /* 16px card border radius */
+  --radius-pill: 9999px;             /* Full pill radius */
+
+  /* ─── Transitions ─── */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+}

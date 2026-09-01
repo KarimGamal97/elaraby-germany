@@ -1,0 +1,147 @@
+/**
+ * German UI strings (placeholder, copy of English).
+ */
+export default {
+  // ─── Navigation ────────────────────────────────────────────────
+  'nav.home': 'Startseite',
+  'nav.about': 'Über uns',
+  'nav.aboutUs': 'Über uns',
+  'nav.news': 'Neuigkeiten',
+  'nav.blogs': 'Blogs',
+  'nav.faqs': 'FAQs',
+  'nav.contactUs': 'Kontakt',
+  'nav.careers': 'Karriere',
+  'nav.becomePartner': 'Partner werden',
+  'nav.activateDevice': 'Gerät aktivieren',
+
+  // ─── Common actions ────────────────────────────────────────────
+  'action.learnMore': 'Mehr erfahren',
+  'action.viewAll': 'Alle anzeigen',
+  'action.sendMessage': 'Nachricht senden',
+  'action.backHome': 'Zurück zur Startseite',
+  'action.explore': 'Entdecken',
+  'action.readMore': 'Weiterlesen',
+  'action.readMoreUpper': 'WEITERLESEN',
+  'action.viewAllNews': 'Alle Neuigkeiten anzeigen',
+  'action.viewAllBlogs': 'Alle Blogs anzeigen',
+  'action.enquiryNow': 'Jetzt anfragen',
+  'action.submit': 'Absenden',
+
+  // ─── Form validation ───────────────────────────────────────────
+  'validation.required': 'Dieses Feld ist erforderlich',
+  'validation.email': 'Bitte geben Sie eine gültige E-Mail-Adresse ein',
+  'validation.minLength': 'Muss mindestens {min} Zeichen lang sein',
+  'validation.emailRequired': 'E-Mail ist erforderlich',
+  'validation.emailInvalid': 'Bitte geben Sie eine gültige E-Mail-Adresse ein',
+  'validation.passwordRequired': 'Passwort ist erforderlich',
+  'validation.passwordMinLength': 'Passwort muss mindestens 6 Zeichen lang sein',
+  'validation.fullNameRequired': 'Vollständiger Name ist erforderlich',
+  'validation.fullNameMinLength': 'Vollständiger Name muss mindestens 3 Zeichen lang sein',
+  'validation.phoneRequired': 'Telefonnummer ist erforderlich',
+  'validation.phoneInvalid': 'Bitte geben Sie eine gültige Telefonnummer ein',
+  'validation.passwordsDoNotMatch': 'Passwörter stimmen nicht überein',
+  'validation.tokenRequired': 'Wiederherstellungs-Token ist erforderlich',
+
+  // ─── Auth ──────────────────────────────────────────────────────
+  'auth.welcomeBack': 'Willkommen zurück!',
+  'auth.loginSuccessful': 'Sie haben sich erfolgreich angemeldet.',
+  'auth.loginFailed': 'Anmeldung fehlgeschlagen',
+  'auth.accountCreated': 'Konto erfolgreich erstellt!',
+  'auth.resetLinkSent': 'Link zum Zurücksetzen gesendet!',
+  'auth.passwordResetSuccess': 'Passwort erfolgreich zurückgesetzt!',
+  'auth.passwordResetSuccessMsg': 'Ihr Passwort wurde geändert. Sie können sich jetzt anmelden.',
+  'auth.resetFailed': 'Zurücksetzen fehlgeschlagen',
+
+  // ─── States ────────────────────────────────────────────────────
+  'state.loading': 'Laden...',
+  'state.error': 'Etwas ist schief gelaufen',
+  'state.success': 'Nachricht gesendet!',
+
+  // ─── Footer ────────────────────────────────────────────────────
+  'footer.copyright': '© {year} Elaraby-Germany. Alle Rechte vorbehalten.',
+  'footer.privacy': 'Datenschutzerklärung',
+  'footer.terms': 'Nutzungsbedingungen',
+  'footer.description': 'Verbindung globaler Marken mit europäischen Märkten.',
+  'footer.quickLinks': 'Schnellzugriff',
+  'footer.legal': 'Rechtliches',
+  'footer.resourcesSupport': 'Ressourcen & Support',
+  'footer.contact': 'Kontakt',
+  'footer.imprint': 'Impressum',
+  'footer.cookiePolicy': 'Cookie-Richtlinie',
+  'footer.accessibilityStatement': 'Barrierefreiheit',
+  'footer.termsOfUse': 'Nutzungsbedingungen',
+  'footer.privacyPolicy': 'Datenschutzerklärung',
+  'footer.copyrightGroup': 'ELARABY Group',
+  'footer.allRightsReserved': 'Alle Rechte vorbehalten',
+
+  // ─── Newsletter ────────────────────────────────────────────────
+  'newsletter.title': 'Abonnieren Sie unseren Newsletter & erhalten Sie die neuesten Einblicke',
+  'newsletter.placeholder': 'Geben Sie hier Ihre E-Mail-Adresse ein',
+  'newsletter.description': 'Erhalten Sie Updates zu Veranstaltungen, Geschichten und Möglichkeiten, etwas zu bewirken – direkt in Ihren Posteingang.',
+
+  // ─── Cookie Banner ─────────────────────────────────────────────
+  'cookie.title': 'Wir respektieren Ihre Privatsphäre',
+  'cookie.description': 'Wir verwenden Cookies von Drittanbietern. Sie können Ihre Einstellungen jederzeit akzeptieren oder anpassen.',
+  'cookie.acceptTerms': 'Akzeptiere {link}',
+  'cookie.termsLinkText': 'Allgemeine Geschäftsbedingungen',
+  'cookie.viewDetails': 'Details anzeigen',
+  'cookie.accept': 'Akzeptieren',
+
+  // ─── Blog ──────────────────────────────────────────────────────
+  'blog.filterBy': 'Filtern nach',
+  'blog.category': 'Kategorie',
+  'blog.date': 'Datum',
+  'blog.noArticles': 'Keine Blogbeiträge gefunden.',
+  'blog.backToBlogs': 'Zurück zu Blogs',
+  'blog.tableOfContents': 'Inhaltsverzeichnis',
+  'blog.relatedBlogs': 'Ähnliche Blogs',
+  'blog.mostRecent': 'Neueste',
+  'blog.allBlogs': 'Alle Blogs',
+
+  // ─── News ──────────────────────────────────────────────────────
+  'news.filterBy': 'Filtern nach',
+  'news.category': 'Kategorie',
+  'news.date': 'Datum',
+  'news.noArticles': 'Keine Neuigkeiten gefunden.',
+  'news.backToMediaCentre': 'Zurück zum Medienzentrum',
+  'news.tableOfContents': 'Inhaltsverzeichnis',
+  'news.relatedNews': 'Ähnliche Neuigkeiten',
+
+  // ─── Contact ───────────────────────────────────────────────────
+  'contact.title': 'Kontaktieren Sie uns',
+  'contact.subtitle': 'Egal, ob Sie Unterstützung suchen, geschäftlich mit uns zusammenarbeiten möchten oder Presseinformationen benötigen – wir verbinden Sie gerne mit dem richtigen Team.',
+  'contact.callUs': 'Rufen Sie uns an',
+  'contact.callNow': 'Jetzt anrufen',
+  'contact.whatsapp': 'WhatsApp',
+  'contact.emailUs': 'Schreiben Sie uns',
+  'contact.emailNow': 'E-Mail senden',
+  'contact.contactUsBtn': 'Kontaktieren',
+  'contact.directMessage': 'Direktnachricht senden',
+  'contact.directMessageDesc': 'Egal, ob Sie neugierig sind, mehr über uns zu erfahren, oder bereit sind für eine Zusammenarbeit – wir sind gerne für Sie da.',
+  'contact.fullName': 'Vollständiger Name',
+  'contact.phone': 'Telefonnummer',
+  'contact.email': 'E-Mail-Adresse',
+  'contact.subject': 'Betreff',
+  'contact.message': 'Nachricht',
+  'contact.generalInquiry': 'Allgemeine Anfrage',
+  'contact.partnership': 'Partnerschaftsmöglichkeiten',
+  'contact.support': 'Technischer Support',
+  'contact.careers': 'Karriere & Jobs',
+  'contact.successMsg': 'Ihre Nachricht wurde erfolgreich gesendet. Wir werden uns in Kürze bei Ihnen melden.',
+  'contact.fullNameRequired': 'Vollständiger Name ist erforderlich',
+  'contact.fullNameLength': 'Der vollständige Name muss zwischen 3 und 20 Zeichen lang sein',
+  'contact.emailRequired': 'E-Mail-Adresse ist erforderlich',
+  'contact.emailInvalid': 'Bitte geben Sie eine gültige E-Mail-Adresse ein',
+  'contact.subjectRequired': 'Bitte wählen Sie einen Betreff aus',
+  'contact.messageRequired': 'Nachricht ist erforderlich',
+  'contact.messageLength': 'Die Nachricht muss zwischen 6 und 300 Zeichen lang sein',
+  'contact.submit': 'Absenden',
+  'contact.submitting': 'Wird gesendet...',
+
+  // ─── Error Page ────────────────────────────────────────────────
+  'error.404.message': 'Die gesuchte Seite wurde möglicherweise verschoben, gelöscht oder existiert nicht.',
+  'error.generic.message': 'Ein unerwarteter Fehler ist auf dem Server aufgetreten.',
+  'error.subheading': 'Bringen wir Sie wieder auf den richtigen Weg.',
+  'error.goToHome': 'Zur Startseite',
+  'error.goBack': 'Zurück',
+}

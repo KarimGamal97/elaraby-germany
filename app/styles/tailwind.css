@@ -1,0 +1,10 @@
+/**
+ * OORO Tailwind Entry
+ * Imports tokens and theme, then Tailwind directives.
+ */
+@import './tokens.css';
+@import './theme.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

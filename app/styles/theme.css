@@ -1,0 +1,181 @@
+/**
+ * ElAraby Germany Global Theme
+ * Applies base styles and font import using CSS variables from tokens.css.
+ */
+
+@font-face {
+   font-family: 'Helvetica Neue LT Arabic';
+   src: url('~/assets/fonts/helvetica-neue-lt-arabic-45-light.woff2') format('woff2');
+   font-weight: 300;
+   font-style: normal;
+   font-display: swap;
+ }
+ 
+ @font-face {
+   font-family: 'Helvetica Neue LT Arabic';
+   src: url('~/assets/fonts/helveticaneuelt-arabic-55-roman.woff2') format('woff2');
+   font-weight: 400;
+   font-style: normal;
+   font-display: swap;
+ }
+ 
+ @font-face {
+   font-family: 'Helvetica Neue LT Arabic';
+   src: url('~/assets/fonts/helvetica-neue-lt-arabic-75-bold.woff2') format('woff2');
+   font-weight: 700;
+   font-style: normal;
+   font-display: swap;
+ }
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-default);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── RTL Support ──────────────────────────────────────────────── */
+[dir='rtl'] {
+  text-align: right;
+}
+
+/* ─── Focus ring ───────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm, 4px);
+}
+
+/* ─── Scrollbar ────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-accent);
+  border-radius: 3px;
+}
+
+/* ─── Global Rich-Text / HTML Reset for v-html ────────────────── */
+pre,
+code,
+.ql-syntax {
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: anywhere !important;
+  font-family: inherit !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+pre *,
+code *,
+.ql-syntax * {
+  white-space: normal !important;
+  word-break: normal !important;
+  font-family: inherit !important;
+}
+
+/* ─── SweetAlert2 OORO Dark Theme ─────────────────────────────── */
+.swal2-container {
+  z-index: 99999 !important;
+  backdrop-filter: blur(8px) !important;
+  background: rgba(10, 7, 24, 0.75) !important;
+}
+
+.ooro-swal-popup {
+  background: #1d1738 !important;
+  border: 1px solid rgba(121, 94, 255, 0.3) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(121, 94, 255, 0.2) !important;
+  padding: 2rem 1.5rem !important;
+}
+
+.ooro-swal-title {
+  color: #ffffff !important;
+  font-family: var(--font-sans) !important;
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  margin-top: 0.5rem !important;
+}
+
+.ooro-swal-html {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.9375rem !important;
+  line-height: 1.6 !important;
+  margin: 0.75rem 0 !important;
+}
+
+.ooro-swal-confirm-btn {
+  background: #795eff !important;
+  color: #ffffff !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.9375rem !important;
+  font-weight: 500 !important;
+  padding: 0.625rem 2rem !important;
+  border-radius: 9999px !important;
+  border: 1px solid transparent !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  outline: none !important;
+  margin-top: 0.5rem !important;
+}
+
+.ooro-swal-confirm-btn:hover {
+  background: #6849ff !important;
+  box-shadow: 0 4px 15px rgba(121, 94, 255, 0.4) !important;
+}
+
+.ooro-swal-cancel-btn {
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.9375rem !important;
+  font-weight: 500 !important;
+  padding: 0.625rem 1.5rem !important;
+  border-radius: 9999px !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  outline: none !important;
+  margin-top: 0.5rem !important;
+}
+
+.ooro-swal-cancel-btn:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+}
+
+.swal2-icon.swal2-success {
+  border-color: #10b981 !important;
+  color: #10b981 !important;
+}
+
+.swal2-icon.swal2-success [class^='swal2-success-line'] {
+  background-color: #10b981 !important;
+}
+
+.swal2-icon.swal2-success .swal2-success-ring {
+  border-color: rgba(16, 185, 129, 0.3) !important;
+}
+
+.swal2-icon.swal2-error {
+  border-color: #ef4444 !important;
+  color: #ef4444 !important;
+}
+
+.swal2-icon.swal2-error [class^='swal2-x-mark-line'] {
+  background-color: #ef4444 !important;
+}
